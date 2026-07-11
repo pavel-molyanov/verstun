@@ -493,7 +493,9 @@ MIT
 
 ## Автор
 
-Павел Молянов - [molyanov.ru](https://molyanov.ru)
+Павел Молянов
+
+Мой сайт: [molyanov.ru](https://molyanov.ru)
 
 Веду Телеграм-канал про AI, предпринимательство, менеджмент и вайбкодинг ->
 <a href="https://t.me/+LATr_Jgwz5EzNDM6">@molyanov_blog</a>
