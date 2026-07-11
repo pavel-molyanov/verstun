@@ -320,7 +320,9 @@ MIT
 
 ## Author
 
-Pavel Molyanov - [molyanov.ru](https://molyanov.ru)
+Pavel Molyanov
+
+My website: [molyanov.ru](https://molyanov.ru)
 
 I write a Telegram channel about AI, entrepreneurship, management, and
 vibecoding: [@molyanov_blog](https://t.me/+LATr_Jgwz5EzNDM6)
